@@ -1,0 +1,102 @@
+{
+  "airline": "Nerana Air",
+  "livery": {
+    "primaryColors": ["black", "green", "yellow"],
+    "tailIcon": "wave"
+  },
+  "headquarters": ["Delhi", "Ahmedabad", "Bengaluru", "Mumbai", "Hyderabad"],
+  "hubs": [
+    {"city": "Delhi", "country": "India"},
+    {"city": "Ahmedabad", "country": "India"},
+    {"city": "Bengaluru", "country": "India"},
+    {"city": "Mumbai", "country": "India"},
+    {"city": "Hyderabad", "country": "India"}
+  ],
+  "fleet": [
+    {
+      "type": "A320neo",
+      "count": 10,
+      "roles": ["regional", "medium-haul"],
+      "cabin": {
+        "economy": {
+          "layout": "3-3",
+          "seatPitch": 30,
+          "seatColor": "green",
+          "headrestColor": "yellow",
+          "trayTableColor": "grey",
+          "IFE": true,
+          "mealOptions": ["Tray 1: instant noodles, bagel, bread+butter", "Tray 2: pasta, bread+butter, drink"]
+        },
+        "business": {
+          "layout": "2-2",
+          "seatPitch": 50,
+          "seatColor": "light green",
+          "headrestColor": "yellow",
+          "slidingDoor": true,
+          "privacySlogan": "For us, privacy matters",
+          "IFE": true,
+          "mealOptions": ["Caviar bread", "Nut mix", "Cheese platter", "Cake", "Key lime pie", "Rice/pulao/biryani"]
+        }
+      }
+    },
+    {
+      "type": "A321XLR",
+      "count": "TBD",
+      "roles": ["long narrowbody"],
+      "cabin": "same as A320neo"
+    },
+    {
+      "type": "A340",
+      "count": 10,
+      "leasedFrom": "HiFly Malta",
+      "roles": ["medium-long haul Europe"],
+      "cabin": {
+        "economy": "3-4-3 layout, same colors & pitch",
+        "business": "2-2-2 layout, premium meals same as A320neo"
+      }
+    },
+    {
+      "type": "A350-1000",
+      "count": "TBD",
+      "roles": ["long-haul North America"],
+      "cabin": {
+        "economy": "3-3-3 layout, 30-inch pitch, green/yellow seats, grey tray + IFE",
+        "business": "1-2-1 layout, flat beds, sliding doors, 50-55 inch pitch, large IFE, full premium meals including fish & snail curry"
+      }
+    },
+    {
+      "type": "A350-900ULR",
+      "count": "TBD",
+      "roles": ["ultra-long haul"],
+      "cabin": "same as A350-1000, longer flight service (3 meals)"
+    }
+  ],
+  "routes": [
+    {"from": "AMD", "to": "Jordan", "aircraft": "A320neo", "flightTime": "4h15m"},
+    {"from": "Delhi", "to": "Uzbekistan", "aircraft": "A320neo", "flightTime": "4h"},
+    {"from": "Hyderabad", "to": "Sharjah", "aircraft": "A320neo", "flightTime": "3h45m"},
+    {"from": "Mumbai", "to": "Riyadh", "aircraft": "A320neo", "flightTime": "4h30m"},
+    {"from": "Bengaluru", "to": "Jakarta", "aircraft": "A320neo", "flightTime": "5h45m"},
+    {"from": "Bengaluru", "to": "Bali", "aircraft": "A320neo", "flightTime": "6h15m"},
+    {"from": "AMD", "to": "Istanbul", "aircraft": "A321XLR", "flightTime": "4h30m"},
+    {"from": "Bengaluru", "to": "Perth", "aircraft": "A321XLR", "flightTime": "7h45m"},
+    {"from": "Delhi", "to": "Riga", "aircraft": "A340", "flightTime": "6h30m"},
+    {"from": "Delhi", "to": "Rome", "aircraft": "A340", "flightTime": "7h"},
+    {"from": "Mumbai", "to": "Milan", "aircraft": "A340", "flightTime": "7h"},
+    {"from": "Mumbai", "to": "Naples", "aircraft": "A340", "flightTime": "6h45m"},
+    {"from": "Delhi", "to": "London", "aircraft": "A340", "flightTime": "8h"},
+    {"from": "Delhi", "to": "Paris", "aircraft": "A340", "flightTime": "7h30m"},
+    {"from": "Mumbai", "to": "Dublin", "aircraft": "A340", "flightTime": "8h"},
+    {"from": "Delhi", "to": "Madrid", "aircraft": "A340", "flightTime": "7h15m"},
+    {"from": "Mumbai", "to": "Barcelona", "aircraft": "A340", "flightTime": "7h15m"},
+    {"from": "Delhi", "to": "Montreal", "aircraft": "A350-1000", "flightTime": "15h"},
+    {"from": "Delhi", "to": "Toronto", "aircraft": "A350-1000", "flightTime": "15h"},
+    {"from": "Delhi", "to": "New York", "aircraft": "A350-1000", "flightTime": "16h"},
+    {"from": "Delhi", "to": "Boston", "aircraft": "A350-1000", "flightTime": "15h"},
+    {"from": "Mumbai", "to": "Toronto", "aircraft": "A350-1000", "flightTime": "16h"},
+    {"from": "Mumbai", "to": "New York", "aircraft": "A350-1000", "flightTime": "16h"},
+    {"from": "Bengaluru", "to": "Newark", "aircraft": "A350-1000", "flightTime": "16h"},
+    {"from": "Bengaluru", "to": "Toronto", "aircraft": "A350-1000", "flightTime": "16h"},
+    {"from": "Hyderabad", "to": "New York", "aircraft": "A350-1000", "flightTime": "16h"}
+  ]
+}
